@@ -1,6 +1,6 @@
 cask "superset-intel" do
-  version "2.0.23"
-  sha256 "87c52de39a71caf3b739755297183419c49d09a504c8e44f1297af34bf4a615f"
+  version "2.0.24"
+  sha256 "e5b854984b61345880e928c86988e633b7fcc0f4f310d9f96b5d1a9617183cd6"
 
   url "https://github.com/superset-sh/superset/releases/download/desktop-v#{version}/Superset-x64.dmg"
   name "Superset (Intel)"
